@@ -6,11 +6,11 @@ Zaid GeoLab is an independent geospatial software initiative founded in Morocco 
 
 ## Software
 
-**ORTHOFAST ZD · Planning stage**
+**ORTHOFAST ZD · Private development**
 
-How can a GIS team browse a large orthophoto collection without changing the original imagery? Our first proposed QGIS plugin will explore virtual mosaics, reusable local overviews and explicit handling of NoData. Preserving native resolution and keeping original and corrected imagery distinct are design priorities.
+We have begun private development of a QGIS tool for teams working with large orthophoto collections. The first phase focuses on checking tile alignment, distinguishing corrected imagery from originals and testing how to reuse previews while preserving source data.
 
-There is no public build or download yet. We will publish compatibility notes and repeatable tests alongside any future release.
+Our initial tests use synthetic imagery. There is no public build or download yet.
 
 ## Where we work
 
