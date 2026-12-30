@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-labelledby="name">
+  <title id="name">Zaid GeoLab</title>
+  <rect width="128" height="128" rx="24" fill="#071527"/>
+  <g fill="#ff5016" transform="translate(14 14)">
+    <path d="M17 8H99L79 29H5ZM50 34H76L49 65H23ZM20 70H95L83 92H0Z"/>
+    <path d="M36 34H43L16 65H9Z"/>
+  </g>
+</svg>

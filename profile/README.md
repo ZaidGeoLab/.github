@@ -1,16 +1,16 @@
 ![Zaid GeoLab — Engineering smarter geospatial workflows.](https://raw.githubusercontent.com/ZaidGeoLab/.github/main/profile/banner.png)
 
-Zaid GeoLab is an independent geospatial software initiative founded in Morocco by [Zaid Dayane](https://github.com/ZAYZDN), a GIS engineer. We build tools for the work between collecting spatial data and delivering a map that someone else can reproduce.
+Zaid GeoLab builds geospatial software for desktop GIS, imagery review and spatial data quality. GIS engineer [Zaid Dayane](https://github.com/ZAYZDN) founded the independent initiative in Morocco.
 
 [Software](#software) · [Engineering standards](https://github.com/ZaidGeoLab/.github/blob/main/STANDARDS.md) · [Collaborate](https://github.com/ZaidGeoLab/.github/blob/main/CONTRIBUTING.md)
 
 ## Software
 
-**ORTHOFAST ZD · Private development**
+### ORTHOFAST ZD · QGIS · Private development
 
-We have begun private development of a QGIS tool for teams working with large orthophoto collections. The first phase focuses on checking tile alignment, distinguishing corrected imagery from originals and testing how to reuse previews while preserving source data.
+When a survey team receives a corrected orthophoto, how can it tell which tile changed and whether the edges still line up? ORTHOFAST ZD explores that review step in QGIS. We use synthetic imagery to study alignment, tile selection and preview reuse while preserving the originals.
 
-Our initial tests use synthetic imagery. There is no public build or download yet.
+There is no public build or download. The public [community repository](https://github.com/ZaidGeoLab/.github) contains our engineering standards, reporting channels and contribution guidelines.
 
 ## Where we work
 
@@ -22,10 +22,12 @@ Our initial tests use synthetic imagery. There is no public build or download ye
 
 ## How we evaluate a tool
 
-A fast preview is useful only if the underlying pixels, coordinates and provenance remain trustworthy. We aim to document the inputs, versions, cache state and measurement method behind each result. Demonstrations use synthetic or redistributable data.
+1. **Protect the input.** Keep generated files separate and verify that the originals are unchanged.
+2. **Check correctness.** Compare coordinates, pixels or geometries against a known example. Include a failure case and a safe retry.
+3. **Measure repeatably.** Record versions, workload and cache state. Report preparation time separately from repeated use.
 
 ## Bring a workflow
 
-[Describe a problem](https://github.com/ZaidGeoLab/.github/issues/new/choose) with a small example, the result you need and the software versions involved. We welcome field experience, reproducible test cases and documentation reviews. Please keep client data and precise site locations out of public issues.
+[Propose a workflow](https://github.com/ZaidGeoLab/.github/issues/new/choose) with the manual steps, a synthetic example, the software versions and a result someone else can check. For example, describe two adjacent tiles with a one-pixel gap and how a reviewer should see it. Keep client files, local paths and sensitive locations out of public issues.
 
 [Organization repositories](https://github.com/orgs/ZaidGeoLab/repositories) · [Private security reports](https://github.com/ZaidGeoLab/.github/security/advisories/new)
